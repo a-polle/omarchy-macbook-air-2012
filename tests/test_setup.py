@@ -276,3 +276,11 @@ esac""")
             self.assertIn("brightness", j.data["modules"])
             setup.undo(self.m, j, self.execute)
         self.assertEqual(json.loads(path.read_bytes())["idle"]["lock"], 456)
+
+    def test_recommended_preset(self):
+        self.assertEqual(setup.RECOMMENDED, ("wallpaper", "brightness", "graphics", "widget"))
+        setup.preview(self.m, list(setup.RECOMMENDED))
+        self.assertFalse(setup.read_state(self.m))
+        with patch("builtins.input", return_value="yes"):
+            setup.install(self.m, list(setup.RECOMMENDED), self.execute)
+        self.assertEqual(setup.read_state(self.m)["modules"], list(setup.RECOMMENDED))

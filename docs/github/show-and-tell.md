@@ -16,7 +16,7 @@ On Omarchy 4.6.1, kernel `7.3.6-17-omarchy`, all **10 checks in `omarchy rollcal
 
 ## What I'd like to give back
 
-I've put together a [community setup kit and hardware report](https://github.com/a-polle/omarchy-macbook-air-2012) for other owners. It uses the official Omarchy installer. After installation you can inspect what the kit would do with `./setup.sh --dry-run` and choose the individual changes you want. You can also use the diagnostics alone.
+I've put together a [community setup kit and hardware report](https://github.com/a-polle/omarchy-macbook-air-2012) for other owners. It uses the official Omarchy installer. After installation you can preview the safe everyday set (`wallpaper`, `brightness`, `graphics`, `widget`) with `./setup.sh --dry-run --recommended` and apply it with `./setup.sh --recommended`, or pick individual changes and run the diagnostics alone.
 
 The installer has been exercised on simulated systems. The hardware report comes from my already configured Air. I kept this daily driver intact, so I'd especially appreciate a fresh-install report from someone with a spare machine or drive. The power and fan options are experimental.
 

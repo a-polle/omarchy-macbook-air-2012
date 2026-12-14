@@ -20,7 +20,7 @@ The reference owner chose a fixed Performance profile. The kit starts in Auto, w
 ### What it installs
 
 - A root-owned profile controller and `air2012-power` command, a systemd oneshot unit and a udev rule that reapplies the selected mode on mains changes. Boot and resume also trigger application.
-- A module list for Intel package temperature, power clamping and RAPL. The controller checks that thermald is running and can read the relevant hardware.
+- A module list for Intel package temperature, power clamping and RAPL, plus an 88 °C `thermald` backstop at `/etc/thermald/thermal-conf.xml` (installed only when no file is already there). On `MacBookAir5,1`, `x86_pkg_temp` ships with unset trip points so unconfigured `thermald` takes no action even at 91 °C; the backstop engages `intel_powerclamp` first and ACPI `Processor` throttling second, omitting `rapl_controller` so `thermald` does not reset PL1 caps on release. The controller checks that thermald is running and can read the relevant hardware.
 - The power option temporarily masks power-profiles-daemon if present to avoid two managers writing limits. The normal desktop power selector may become unavailable while this option is installed. The uninstaller restores the recorded service state.
 - A machine already using TLP, tuned, auto-cpufreq or the reference owner's controller should keep its existing policy. This preview will skip conflicting setups. It does not install TLP over the stock manager.
 

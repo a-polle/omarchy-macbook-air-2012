@@ -1,6 +1,6 @@
 # Omarchy on the 11-inch MacBook Air (2012)
 
-**MacBookAir5,1 · Community preview 0.1.0 · Tested desktop running Omarchy 4.6.1**
+**MacBookAir5,1 · Community preview 0.1.1 · Tested desktop running Omarchy 4.6.1**
 
 How well can a 14-year-old Intel Air run a modern Wayland desktop? On mine, surprisingly well. I kept the window animations, blur and glassy bar. I picked a still wallpaper, disabled background intros and paused the live wallpaper engine. Browsing and light coding feel extremely smooth.
 
@@ -14,7 +14,7 @@ Use the [official x86 installer](https://omarchy.org/manual/getting-started/). B
 
 The Air felt close to ready straight away. I did have to sort out Broadcom Wi-Fi. I later adjusted the brightness keys, cooling, power settings and wallpaper. Your machine may need fewer changes.
 
-**Already on Omarchy?** Download the [preview ZIP](https://github.com/a-polle/omarchy-macbook-air-2012/releases/download/v0.1.0-preview/omarchy-macbook-air-2012-v0.1.0-preview.zip) or use **Code → Download ZIP**, extract it and open a terminal in the folder containing `setup.sh`. Review the scripts before installing. Use your regular account.
+**Already on Omarchy?** Download the [preview ZIP](https://github.com/a-polle/omarchy-macbook-air-2012/releases/download/v0.1.1-preview/omarchy-macbook-air-2012-v0.1.1-preview.zip) or use **Code → Download ZIP**, extract it and open a terminal in the folder containing `setup.sh`. Review the scripts before installing. Use your regular account.
 
 ```bash
 # If a ZIP extractor dropped the execute bits
@@ -26,10 +26,11 @@ chmod +x setup.sh diagnostics/*.sh
 ./setup.sh --verify
 ```
 
-If everything works, you're done. To choose improvements, run `./setup.sh`. Every component asks before applying changes. Or review just the parts you want.
+If everything works, you're done. To apply the safe everyday set (`wallpaper`, `brightness`, `graphics`, `widget`) in one go, preview or run `--recommended`. Every component still asks before applying changes. Or run `./setup.sh` to review all nine options individually:
 
 ```bash
-./setup.sh --install wallpaper brightness widget
+./setup.sh --dry-run --recommended
+./setup.sh --recommended
 ```
 
 This is an independent post-install kit. The [physical report](reports/MacBookAir5-1.md) comes from an already configured machine. The new installer and rollback have been tested on simulated machines. **A fresh installation on a spare Air is still needed.** The power and cooling options are experimental.

@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<!--
+  MacBookAir5,1 (i7-3667U) emergency package temperature backstop for thermald.
+
+  Stock x86_pkg_temp ships with unset trip points (-274000) and no bound cooling
+  devices on this model, so thermald without a configuration takes no action
+  under sustained load. This adds an 88 C sequential passive trip using
+  intel_powerclamp first and ACPI Processor throttling second, leaving
+  rapl_controller out so thermald never resets custom PL1 power caps on release.
+-->
+<ThermalConfiguration>
+  <Platform>
+    <Name>MacBookAir5,1 package temperature backstop</Name>
+    <ProductName>MacBookAir5,1</ProductName>
+    <Preference>QUIET</Preference>
+    <ThermalZones>
+      <ThermalZone>
+        <Type>cpu</Type>
+        <TripPoints>
+          <TripPoint>
+            <SensorType>x86_pkg_temp</SensorType>
+            <Temperature>88000</Temperature>
+            <type>passive</type>
+            <ControlType>SEQUENTIAL</ControlType>
+            <CoolingDevice>
+              <index>1</index>
+              <type>intel_powerclamp</type>
+              <influence>100</influence>
+              <SamplingPeriod>4</SamplingPeriod>
+            </CoolingDevice>
+            <CoolingDevice>
+              <index>2</index>
+              <type>Processor</type>
+              <influence>50</influence>
+              <SamplingPeriod>6</SamplingPeriod>
+            </CoolingDevice>
+          </TripPoint>
+        </TripPoints>
+      </ThermalZone>
+    </ThermalZones>
+  </Platform>
+</ThermalConfiguration>

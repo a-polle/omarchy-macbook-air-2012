@@ -90,6 +90,8 @@ def restore(j, units, names, execute):
         enabled, running = old[THERMAL]
         if not running:
             execute("systemctl", "stop", THERMAL)
+        elif "etc/thermald/thermal-conf.xml" in names:
+            execute("systemctl", "restart", THERMAL)
         if enabled == "disabled":
             execute("systemctl", "disable", THERMAL)
     if PPD in units:
@@ -124,12 +126,20 @@ def apply(j, m, name, execute=run):
             put("etc/udev/rules.d/90-air2012.rules", "configs/90-air2012.rules")
             j.put("etc/modules-load.d/air2012.conf",
                   b"intel_rapl_msr\nx86_pkg_temp_thermal\nintel_powerclamp\n")
+            installed_thermal_conf = not (m.root / "etc/thermald/thermal-conf.xml").exists()
+            if installed_thermal_conf:
+                put("etc/thermald/thermal-conf.xml", "configs/thermal-conf.xml")
             reload_services(execute)
             if unit_state(m, PPD) not in ("missing", "not-found", "masked"):
                 remember(j, m, PPD)
                 execute("systemctl", "mask", "--now", PPD)
+            was_running = active(m, THERMAL)
             remember(j, m, THERMAL)
-            execute("systemctl", "enable", "--now", THERMAL)
+            if was_running and installed_thermal_conf:
+                execute("systemctl", "enable", THERMAL)
+                execute("systemctl", "restart", THERMAL)
+            else:
+                execute("systemctl", "enable", "--now", THERMAL)
             remember(j, m, POWER)
             j.put("etc/air2012-power-enabled", b"")
             execute("systemctl", "enable", "--now", POWER)

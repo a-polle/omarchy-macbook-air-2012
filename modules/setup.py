@@ -14,6 +14,7 @@ from state import Conflict, Journal
 
 STATE = ".local/state/omarchy-air2012"
 SYSTEM = ("power", "cooling")
+RECOMMENDED = ("wallpaper", "brightness", "graphics", "widget")
 DETAILS = {
     "wallpaper": "Keep your still image, disable background intros and pause Owe on login",
     "brightness": "Use raw panel steps for brightness keys (including Alt and Shift), minimum 1",
@@ -106,7 +107,7 @@ def describe(name, files, needed):
     if name in SYSTEM:
         print("    Root helpers in /usr/local/lib/air2012 and private state in /var/lib/omarchy-air2012")
     if name == "power":
-        print("    Adds air2012-power command, systemd unit, Intel module list and AC change rule")
+        print("    Adds air2012-power command, systemd unit, Intel module list, AC change rule and 88 C thermald backstop")
         print("    Refuses active TLP. The stock profile menu may be unavailable while installed.")
     elif name == "cooling":
         print("    Adds mbpfan service override with a private curve at /etc/air2012-mbpfan.conf")
@@ -243,21 +244,25 @@ def uninstall(m, execute=system.run):
 
 def main():
     parser = argparse.ArgumentParser(prog="./setup.sh", description=__doc__,
-        epilog="Also: --verify | --report [--json] [--storage] | --benchmark [--seconds N] [--windows N]. "
+        epilog="Also: --recommended | --verify | --report [--json] [--storage] | --benchmark [--seconds N] [--windows N]. "
                "Components: " + ", ".join(DETAILS))
     options = parser.add_mutually_exclusive_group()
     for action in ("check", "dry-run", "install", "uninstall"):
         options.add_argument("--" + action, action="store_true")
+    parser.add_argument("--recommended", action="store_true",
+        help="Select the safe everyday desktop set: " + ", ".join(RECOMMENDED))
     parser.add_argument("components", nargs="*", metavar="component")
     args = parser.parse_args()
+    if args.recommended and (args.components or args.check or args.uninstall):
+        parser.error("Use --recommended on its own or with --dry-run / --install")
     if set(args.components) - DETAILS.keys() or (args.components and not (args.install or args.dry_run)):
         parser.error("Use --install or --dry-run and a listed component name")
     m = Machine()
     info(m)
     if args.check:
         return
-    names = args.components or list(DETAILS)
-    if args.dry_run or not (args.install or args.uninstall):
+    names = list(RECOMMENDED) if args.recommended else (args.components or list(DETAILS))
+    if args.dry_run or not (args.install or args.uninstall or args.recommended):
         preview(m, names)
         if args.dry_run or not sys.stdin.isatty():
             return
@@ -267,7 +272,7 @@ def main():
         raise Conflict("Use your normal user in an interactive terminal.")
     if args.uninstall:
         uninstall(m)
-    elif args.install or yes("Review individual components for installation?"):
+    elif args.install or args.recommended or yes("Review individual components for installation?"):
         install(m, names)
 
 

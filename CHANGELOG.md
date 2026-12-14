@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 — Community preview, 14 December 2026
+
+- Added `--recommended` preset (`wallpaper`, `brightness`, `graphics`, `widget`) for one-command preview and setup of the safe everyday desktop tweaks.
+- Added the verified 88 °C `thermald` emergency backstop (`configs/thermal-conf.xml`) to the `power` module when no `/etc/thermald/thermal-conf.xml` is already present, with clean rollback.
+
 ## 0.1.0 — Community preview, 12 December 2026
 
 - Added the 11-inch Mid-2012 hardware report and a reproducible, privacy-filtered diagnostic tool.

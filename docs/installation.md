@@ -40,10 +40,10 @@ The preview shows applicable changes and conflicts. The report writes only to yo
 ## 4. Choose only what you need
 
 ```bash
-./setup.sh
+./setup.sh --recommended
 ```
 
-The interactive menu asks before each component. Pressing Enter declines a change. For a shorter review, name components explicitly, for example `./setup.sh --install wallpaper brightness widget`. You still confirm each one.
+`--recommended` walks through the four safe everyday components (`wallpaper`, `brightness`, `graphics`, `widget`) without touching Wi-Fi or experimental power/cooling services. Preview it first with `./setup.sh --dry-run --recommended`. To review all nine options instead, run `./setup.sh`, or pass specific names with `./setup.sh --install wallpaper brightness widget`. Every component still asks before applying changes; pressing Enter declines it.
 
 | Option | When it helps | What to expect |
 | --- | --- | --- |

@@ -166,3 +166,24 @@ class Services(Air):
             with self.assertRaisesRegex(Conflict, "service state"):
                 system.preflight(self.m, name)
         self.assertFalse(self.events)
+
+    def test_thermal_conf_installed_and_removed(self):
+        conf = self.root / "etc/thermald/thermal-conf.xml"
+        self.running.add(system.THERMAL)
+        with Journal(self.root, system.STATE) as j:
+            system.apply(j, self.m, "power", self.execute)
+            self.assertTrue(conf.is_file())
+            self.assertIn("88000", conf.read_text())
+            self.assertIn(("systemctl", "restart", system.THERMAL), self.events)
+            self.events.clear()
+            system.restore(j, set(j.data["services"]), list(j.data["files"]), self.execute)
+            self.assertFalse(conf.exists())
+            self.assertIn(("systemctl", "restart", system.THERMAL), self.events)
+
+    def test_existing_thermal_conf_preserved(self):
+        conf = self.put("etc/thermald/thermal-conf.xml", "<ThermalConfiguration/>")
+        with Journal(self.root, system.STATE) as j:
+            system.apply(j, self.m, "power", self.execute)
+            self.assertEqual(conf.read_text(), "<ThermalConfiguration/>\n")
+            system.restore(j, set(j.data["services"]), list(j.data["files"]), self.execute)
+            self.assertEqual(conf.read_text(), "<ThermalConfiguration/>\n")
