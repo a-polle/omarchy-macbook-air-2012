@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "mba.status",
+  "name": "Air status",
+  "author": "Omarchy Air community",
+  "version": "0.1.0",
+  "description": "CPU temperature, fan speed, memory and power mode on an Intel Air.",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Air status",
+    "description": "Temperature and system readings",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

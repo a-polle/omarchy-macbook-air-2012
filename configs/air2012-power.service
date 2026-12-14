@@ -1,0 +1,12 @@
+[Unit]
+Description=Apply the selected Intel MacBook Air power limits
+Wants=thermald.service
+After=systemd-modules-load.service thermald.service suspend.target hibernate.target hybrid-sleep.target suspend-then-hibernate.target
+ConditionPathExists=/etc/air2012-power-enabled
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -IB /usr/local/lib/air2012/controller.py apply
+
+[Install]
+WantedBy=multi-user.target suspend.target hibernate.target hybrid-sleep.target suspend-then-hibernate.target

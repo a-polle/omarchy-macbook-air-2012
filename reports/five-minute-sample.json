@@ -1,0 +1,461 @@
+{
+  "seconds_each": 25,
+  "windows": [
+    {
+      "samples": 25,
+      "wifi_up_at_both_ends": true,
+      "wifi_carrier_changes": 0,
+      "wifi_rx_errors": 0,
+      "wifi_tx_errors": 0,
+      "cpu_busy_percent": 19.59,
+      "available_MiB": {
+        "min": 5308.914,
+        "median": 5324.625,
+        "max": 5334.465
+      },
+      "swap_used_MiB": {
+        "min": 11.461,
+        "median": 11.461,
+        "max": 11.461
+      },
+      "package_C": {
+        "min": 62,
+        "median": 63,
+        "max": 68
+      },
+      "fan_rpm": {
+        "min": 3492,
+        "median": 3496,
+        "max": 3504
+      },
+      "mean_clock_MHz": {
+        "min": 1371.177,
+        "median": 1995.346,
+        "max": 2793.462
+      },
+      "package_throttles_since_boot": {
+        "min": 0,
+        "median": 0,
+        "max": 0
+      }
+    },
+    {
+      "samples": 25,
+      "wifi_up_at_both_ends": true,
+      "wifi_carrier_changes": 0,
+      "wifi_rx_errors": 0,
+      "wifi_tx_errors": 0,
+      "cpu_busy_percent": 19.24,
+      "available_MiB": {
+        "min": 5319.523,
+        "median": 5331.152,
+        "max": 5354.508
+      },
+      "swap_used_MiB": {
+        "min": 11.461,
+        "median": 11.461,
+        "max": 11.461
+      },
+      "package_C": {
+        "min": 62,
+        "median": 63,
+        "max": 68
+      },
+      "fan_rpm": {
+        "min": 3492,
+        "median": 3497,
+        "max": 3504
+      },
+      "mean_clock_MHz": {
+        "min": 1078.778,
+        "median": 2040.492,
+        "max": 2860.099
+      },
+      "package_throttles_since_boot": {
+        "min": 0,
+        "median": 0,
+        "max": 0
+      }
+    },
+    {
+      "samples": 25,
+      "wifi_up_at_both_ends": true,
+      "wifi_carrier_changes": 0,
+      "wifi_rx_errors": 0,
+      "wifi_tx_errors": 0,
+      "cpu_busy_percent": 17.92,
+      "available_MiB": {
+        "min": 5330.453,
+        "median": 5339.586,
+        "max": 5344.461
+      },
+      "swap_used_MiB": {
+        "min": 11.461,
+        "median": 11.461,
+        "max": 11.461
+      },
+      "package_C": {
+        "min": 62,
+        "median": 63,
+        "max": 67
+      },
+      "fan_rpm": {
+        "min": 3490,
+        "median": 3496,
+        "max": 3505
+      },
+      "mean_clock_MHz": {
+        "min": 800.182,
+        "median": 1788.85,
+        "max": 2993.047
+      },
+      "package_throttles_since_boot": {
+        "min": 0,
+        "median": 0,
+        "max": 0
+      }
+    },
+    {
+      "samples": 25,
+      "wifi_up_at_both_ends": true,
+      "wifi_carrier_changes": 0,
+      "wifi_rx_errors": 0,
+      "wifi_tx_errors": 0,
+      "cpu_busy_percent": 18.41,
+      "available_MiB": {
+        "min": 5344.422,
+        "median": 5351.094,
+        "max": 5362.219
+      },
+      "swap_used_MiB": {
+        "min": 11.461,
+        "median": 11.461,
+        "max": 11.461
+      },
+      "package_C": {
+        "min": 61,
+        "median": 63,
+        "max": 66
+      },
+      "fan_rpm": {
+        "min": 3492,
+        "median": 3495,
+        "max": 3501
+      },
+      "mean_clock_MHz": {
+        "min": 1269.79,
+        "median": 2105.164,
+        "max": 2993.022
+      },
+      "package_throttles_since_boot": {
+        "min": 0,
+        "median": 0,
+        "max": 0
+      }
+    },
+    {
+      "samples": 25,
+      "wifi_up_at_both_ends": true,
+      "wifi_carrier_changes": 0,
+      "wifi_rx_errors": 0,
+      "wifi_tx_errors": 0,
+      "cpu_busy_percent": 21.62,
+      "available_MiB": {
+        "min": 5097.855,
+        "median": 5365.68,
+        "max": 5377.301
+      },
+      "swap_used_MiB": {
+        "min": 11.461,
+        "median": 11.461,
+        "max": 11.461
+      },
+      "package_C": {
+        "min": 61,
+        "median": 62,
+        "max": 67
+      },
+      "fan_rpm": {
+        "min": 3492,
+        "median": 3495,
+        "max": 3503
+      },
+      "mean_clock_MHz": {
+        "min": 1047.916,
+        "median": 1961.107,
+        "max": 2740.043
+      },
+      "package_throttles_since_boot": {
+        "min": 0,
+        "median": 0,
+        "max": 0
+      }
+    },
+    {
+      "samples": 25,
+      "wifi_up_at_both_ends": true,
+      "wifi_carrier_changes": 0,
+      "wifi_rx_errors": 0,
+      "wifi_tx_errors": 0,
+      "cpu_busy_percent": 15.3,
+      "available_MiB": {
+        "min": 5154.133,
+        "median": 5169.664,
+        "max": 5191.871
+      },
+      "swap_used_MiB": {
+        "min": 11.461,
+        "median": 11.461,
+        "max": 11.461
+      },
+      "package_C": {
+        "min": 60,
+        "median": 63,
+        "max": 65
+      },
+      "fan_rpm": {
+        "min": 3492,
+        "median": 3497,
+        "max": 3503
+      },
+      "mean_clock_MHz": {
+        "min": 978.372,
+        "median": 2090.586,
+        "max": 3000.727
+      },
+      "package_throttles_since_boot": {
+        "min": 0,
+        "median": 0,
+        "max": 0
+      }
+    },
+    {
+      "samples": 25,
+      "wifi_up_at_both_ends": true,
+      "wifi_carrier_changes": 0,
+      "wifi_rx_errors": 0,
+      "wifi_tx_errors": 0,
+      "cpu_busy_percent": 11.45,
+      "available_MiB": {
+        "min": 5205.285,
+        "median": 5239.359,
+        "max": 5255.172
+      },
+      "swap_used_MiB": {
+        "min": 11.461,
+        "median": 11.461,
+        "max": 11.461
+      },
+      "package_C": {
+        "min": 57,
+        "median": 59,
+        "max": 65
+      },
+      "fan_rpm": {
+        "min": 3194,
+        "median": 3492,
+        "max": 3501
+      },
+      "mean_clock_MHz": {
+        "min": 1086.382,
+        "median": 1984.114,
+        "max": 2997.552
+      },
+      "package_throttles_since_boot": {
+        "min": 0,
+        "median": 0,
+        "max": 0
+      }
+    },
+    {
+      "samples": 25,
+      "wifi_up_at_both_ends": true,
+      "wifi_carrier_changes": 0,
+      "wifi_rx_errors": 0,
+      "wifi_tx_errors": 0,
+      "cpu_busy_percent": 22.49,
+      "available_MiB": {
+        "min": 5268.484,
+        "median": 5290.945,
+        "max": 5301.082
+      },
+      "swap_used_MiB": {
+        "min": 11.461,
+        "median": 11.461,
+        "max": 11.461
+      },
+      "package_C": {
+        "min": 58,
+        "median": 59,
+        "max": 65
+      },
+      "fan_rpm": {
+        "min": 3207,
+        "median": 3210,
+        "max": 3218
+      },
+      "mean_clock_MHz": {
+        "min": 798.048,
+        "median": 2159.767,
+        "max": 3090.119
+      },
+      "package_throttles_since_boot": {
+        "min": 0,
+        "median": 0,
+        "max": 0
+      }
+    },
+    {
+      "samples": 25,
+      "wifi_up_at_both_ends": true,
+      "wifi_carrier_changes": 0,
+      "wifi_rx_errors": 0,
+      "wifi_tx_errors": 0,
+      "cpu_busy_percent": 33.05,
+      "available_MiB": {
+        "min": 5254.91,
+        "median": 5284.434,
+        "max": 5303.941
+      },
+      "swap_used_MiB": {
+        "min": 11.457,
+        "median": 11.461,
+        "max": 11.461
+      },
+      "package_C": {
+        "min": 58,
+        "median": 60,
+        "max": 67
+      },
+      "fan_rpm": {
+        "min": 3205,
+        "median": 3210,
+        "max": 3215
+      },
+      "mean_clock_MHz": {
+        "min": 798.131,
+        "median": 2123.133,
+        "max": 2998.294
+      },
+      "package_throttles_since_boot": {
+        "min": 0,
+        "median": 0,
+        "max": 0
+      }
+    },
+    {
+      "samples": 25,
+      "wifi_up_at_both_ends": true,
+      "wifi_carrier_changes": 0,
+      "wifi_rx_errors": 0,
+      "wifi_tx_errors": 0,
+      "cpu_busy_percent": 26.91,
+      "available_MiB": {
+        "min": 4859.137,
+        "median": 4891.836,
+        "max": 5276.223
+      },
+      "swap_used_MiB": {
+        "min": 11.457,
+        "median": 11.457,
+        "max": 11.457
+      },
+      "package_C": {
+        "min": 59,
+        "median": 62,
+        "max": 66
+      },
+      "fan_rpm": {
+        "min": 3205,
+        "median": 3211,
+        "max": 3217
+      },
+      "mean_clock_MHz": {
+        "min": 1149.884,
+        "median": 2255.716,
+        "max": 2992.981
+      },
+      "package_throttles_since_boot": {
+        "min": 0,
+        "median": 0,
+        "max": 0
+      }
+    },
+    {
+      "samples": 25,
+      "wifi_up_at_both_ends": true,
+      "wifi_carrier_changes": 0,
+      "wifi_rx_errors": 0,
+      "wifi_tx_errors": 0,
+      "cpu_busy_percent": 10.2,
+      "available_MiB": {
+        "min": 4836.648,
+        "median": 4839.824,
+        "max": 4868.336
+      },
+      "swap_used_MiB": {
+        "min": 11.457,
+        "median": 11.457,
+        "max": 11.457
+      },
+      "package_C": {
+        "min": 57,
+        "median": 58,
+        "max": 59
+      },
+      "fan_rpm": {
+        "min": 2898,
+        "median": 3209,
+        "max": 3216
+      },
+      "mean_clock_MHz": {
+        "min": 1258.195,
+        "median": 1900.057,
+        "max": 3028.674
+      },
+      "package_throttles_since_boot": {
+        "min": 0,
+        "median": 0,
+        "max": 0
+      }
+    },
+    {
+      "samples": 25,
+      "wifi_up_at_both_ends": true,
+      "wifi_carrier_changes": 0,
+      "wifi_rx_errors": 0,
+      "wifi_tx_errors": 0,
+      "cpu_busy_percent": 17.64,
+      "available_MiB": {
+        "min": 4646.508,
+        "median": 4813.891,
+        "max": 4836.211
+      },
+      "swap_used_MiB": {
+        "min": 11.457,
+        "median": 11.457,
+        "max": 11.457
+      },
+      "package_C": {
+        "min": 55,
+        "median": 57,
+        "max": 66
+      },
+      "fan_rpm": {
+        "min": 2575,
+        "median": 2907,
+        "max": 2917
+      },
+      "mean_clock_MHz": {
+        "min": 1209.963,
+        "median": 1852.864,
+        "max": 2990.919
+      },
+      "package_throttles_since_boot": {
+        "min": 0,
+        "median": 0,
+        "max": 0
+      }
+    }
+  ]
+}

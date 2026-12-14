@@ -1,0 +1,7 @@
+{
+  "details": "CPU %1 °C  ·  Lüfter %2 U/min\nRAM %3%  ·  %4",
+  "performance": "Leistung",
+  "balanced": "Ausgeglichen",
+  "saver": "Energiesparen",
+  "unknown": "Systemprofil"
+}

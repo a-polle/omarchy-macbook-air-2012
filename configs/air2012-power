@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+case ${1:-status} in
+    status|saver|balanced|performance|auto) ;;
+    *) echo "Usage: air2012-power [status|auto|balanced|saver|performance]" >&2; exit 2 ;;
+esac
+exec /usr/bin/python3 -IB /usr/local/lib/air2012/controller.py "${1:-status}"

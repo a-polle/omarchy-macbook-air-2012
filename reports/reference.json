@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "date_utc": "2026-12-12",
+  "hardware": {
+    "model": "MacBookAir5,1",
+    "firmware": "264.0.0.0.0",
+    "cpu": "i7-3667U",
+    "logical_cpus": 4,
+    "RAM_usable_MiB": 7834.133,
+    "SSD_GiB": 113.0,
+    "graphics_PCI": "8086:0166",
+    "i915_bound": true,
+    "panel_mode": "1366x768",
+    "acpi_backlight_max": 15,
+    "wifi_PCI": [
+      "14e4:4353"
+    ],
+    "wifi_driver": [
+      "wl"
+    ],
+    "charge_cycles": 5,
+    "capacity_raw_percent": 103,
+    "charge_full_mAh": 5000.0,
+    "design_mAh": 4800.0
+  },
+  "kernel": "7.3.6-17-omarchy",
+  "packages": {
+    "omarchy": "4.6.1-1",
+    "linux-omarchy": "1:7.3.6-17",
+    "linux-omarchy-headers": "1:7.3.6-17",
+    "hyprland": "0.57.2-12.1",
+    "quickshell": "0.3.2.r7.g2b4501a-15",
+    "mesa": "1:26.3.1-3",
+    "libva-intel-driver": "2.4.5-1",
+    "broadcom-wl-dkms": "6.30.223.271-50",
+    "dkms": "3.4.5-1",
+    "networkmanager": "1.58.1-3",
+    "mbpfan": "2.5.0-1",
+    "tlp": "1.11.0-1",
+    "thermald": "2:2.5.13-1",
+    "brightnessctl": "0.5.1-3",
+    "pipewire": "1:1.6.12-1",
+    "wireplumber": "0.5.19-1",
+    "bluez": "5.88-1",
+    "intel-ucode": "20261110-1",
+    "linux-firmware-broadcom": "20261124-1",
+    "owe": "0.2.20-2"
+  },
+  "desktop": {
+    "animations": true,
+    "blur": true,
+    "shadows": false,
+    "intros_disabled": true,
+    "background_type": "image",
+    "owe_pause_override": true
+  },
+  "system": {
+    "boot_system": "26.847s",
+    "user_manager": "236ms",
+    "zram_MiB": 7834.0,
+    "zram_codec": "zstd",
+    "swappiness": 100,
+    "i965_VA_API": true,
+    "H264_decode": true,
+    "cpu_max_MHz": 3200.0,
+    "gpu_max_MHz": 1150,
+    "turbo_off": 0,
+    "long_limit_W": 13.0,
+    "short_limit_W": 15.0
+  },
+  "snapshot": {
+    "available_MiB": 3545.598,
+    "swap_used_MiB": 12.246,
+    "package_C": 69.0,
+    "fan_rpm": 4051,
+    "mean_clock_MHz": 2228.838,
+    "package_throttles_since_boot": 0,
+    "discharge_W": null,
+    "battery_state": "Charging"
+  },
+  "rollcall": {
+    "wifi": "pass",
+    "bluetooth": "pass",
+    "audio-output": "pass",
+    "audio-input": "pass",
+    "panel": "pass",
+    "backlight": "pass",
+    "touchpad": "pass",
+    "graphics": "pass",
+    "battery": "pass",
+    "services": "pass"
+  },
+  "storage": {
+    "sda_SMART": "PASSED",
+    "btrfs_root_errors": 0,
+    "Reallocated_Sector_Ct": 0,
+    "Current_Pending_Sector": 0,
+    "UDMA_CRC_Error_Count": 0
+  }
+}

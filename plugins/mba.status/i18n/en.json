@@ -1,0 +1,7 @@
+{
+  "details": "CPU %1 °C  ·  Fan %2 RPM\nRAM %3%  ·  %4",
+  "performance": "Performance",
+  "balanced": "Balanced",
+  "saver": "Saver",
+  "unknown": "System profile"
+}

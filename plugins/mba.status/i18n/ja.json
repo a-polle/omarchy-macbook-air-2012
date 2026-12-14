@@ -1,0 +1,7 @@
+{
+  "details": "CPU %1 °C  ·  ファン %2 RPM\nメモリ %3%  ·  %4",
+  "performance": "パフォーマンス",
+  "balanced": "バランス",
+  "saver": "省電力",
+  "unknown": "システム設定"
+}
