@@ -6,7 +6,7 @@ files=(setup.sh configs/air2012-power diagnostics/*.sh modules/*.sh plugins/mba.
 for file in "${files[@]}"; do bash -n "$file"; done
 shellcheck "${files[@]}"
 luac -p configs/brightness.lua
-if command -v udevadm >/dev/null && udevadm --help | grep -q 'verify'; then
+if command -v udevadm >/dev/null && grep -q 'verify' < <(udevadm --help); then
     udevadm verify configs/90-air2012.rules
 fi
 if command -v omarchy >/dev/null; then
