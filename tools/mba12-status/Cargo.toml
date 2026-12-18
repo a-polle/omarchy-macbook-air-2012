@@ -1,0 +1,16 @@
+[package]
+name = "mba12-status"
+version = "0.1.0"
+edition = "2021"
+description = "Power mode, temperature, CPU and memory readings for the 2012 MacBook Air"
+license = "MIT"
+
+[dependencies]
+libc = "0.2"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

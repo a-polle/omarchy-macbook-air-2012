@@ -35,6 +35,8 @@ If everything works, you're done. To apply the safe everyday set (`wallpaper`, `
 
 This is an independent post-install kit. The [physical report](reports/MacBookAir5-1.md) comes from an already configured machine. The new installer and rollback have been tested on simulated machines. **A fresh installation on a spare Air is still needed.** The power and cooling options are experimental.
 
+For a custom JSON status bar, see the optional [Rust status reader](tools/mba12-status) on the main branch.
+
 ## What you can choose
 
 | Component | What changes |
